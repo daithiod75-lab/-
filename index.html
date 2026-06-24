@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tokyo (TYO) to Brisbane (BNE) Student Flights</title>
+    <!-- Tailwind CSS for modern responsive styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans JP', sans-serif;
+        }
+        /* Custom transitions */
+        .transition-all-300 {
+            transition: all 0.3s ease-in-out;
+        }
+        /* Language toggling classes */
+        .lang-en { display: block; }
+        .lang-ja { display: none; }
+        
+        html[lang="ja"] .lang-en { display: none; }
+        html[lang="ja"] .lang-ja { display: block; }
+
+        html[lang="ja"] span.lang-en-inline { display: none; }
+        html[lang="ja"] span.lang-ja-inline { display: inline; }
+        html[lang="en"] span.lang-en-inline { display: inline; }
+        html[lang="en"] span.lang-ja-inline { display: none; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen selection:bg-indigo-500 selection:text-white">
+
+    <!-- Top Bilingual Header -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="bg-indigo-600 text-white p-2 rounded-lg shadow-md">
+                    <!-- Airplane SVG Icon -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                    </svg>
+                </div>
+                <div>
+                    <span class="font-extrabold text-lg text-slate-950 tracking-tight block">
+                        <span class="lang-en">TYO ➔ BNE Budget Finder</span>
+                        <span class="lang-ja">東京 ➔ ブリスベン格安フライト</span>
+                    </span>
+                    <span class="text-xs text-slate-500 block -mt-1">
+                        <span class="lang-en">Aug 17 – Aug 27, 2026 • 4 Students</span>
+                        <span class="lang-ja">2026年8月17日〜8月27日 • 学生4名</span>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Language Switcher & Call to Action -->
+            <div class="flex items-center space-x-4">
+                <button onclick="toggleLanguage()" class="flex items-center space-x-1.5 px-3.5 py-1.5 border border-slate-300 rounded-full hover:bg-slate-50 text-sm font-semibold transition-all shadow-sm">
+                    <span class="lang-en">🇯🇵 日本語</span>
+                    <span class="lang-ja">🇬🇧 English</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
+
+        <!-- Hero Summary Section -->
+        <section class="bg-gradient-to-br from-indigo-900 via-indigo-950 to-slate-900 text-white rounded-3xl p-6 sm:p-10 shadow-xl relative overflow-hidden">
+            <!-- Decorative Background Graphic -->
+            <div class="absolute right-0 bottom-0 opacity-10 translate-x-10 translate-y-10">
+                <svg width="400" height="400" fill="currentColor" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="40" stroke="white" stroke-width="1" fill="none" />
+                </svg>
+            </div>
+            
+            <div class="relative z-10 max-w-3xl">
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 mb-4">
+                    <span class="lang-en">📊 Latest August 2026 Pricing</span>
+                    <span class="lang-ja">📊 2026年8月最新価格データ</span>
+                </span>
+                
+                <h1 class="text-3xl sm:text-5xl font-black tracking-tight leading-tight">
+                    <span class="lang-en">Find the Best Way to Brisbane for Your Group</span>
+                    <span class="lang-ja">4名の学生に最適なブリスベン往復ルートを探す</span>
+                </h1>
+                
+                <p class="mt-4 text-slate-300 text-base sm:text-lg leading-relaxed">
+                    <span class="lang-en">We've calculated the best options for 4 passengers flying Economy Class from Tokyo to Brisbane. Jetstar remains the absolute cheapest base option, but smart packaging can save you even more. Explore the options and compute your customized baggage and meal choices below.</span>
+                    <span class="lang-ja">東京からブリスベンへエコノミークラスで渡航する4名分の最適オプションをまとめました。最安はジェットスターですが、荷物の「シェア戦略」などの工夫でさらにコストを削減できます。以下で荷物や食事を含めた総額をシミュレーションしてみましょう。</span>
+                </p>
+            </div>
+
+            <!-- Quick Stats Row -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8 pt-8 border-t border-slate-700/60 relative z-10">
+                <div>
+                    <span class="text-xs text-indigo-300 block">
+                        <span class="lang-en">Cheapest Estimate</span>
+                        <span class="lang-ja">最安往復（目安）</span>
+                    </span>
+                    <span class="text-2xl font-bold text-white">¥88,000<span class="text-sm font-medium"> / pp</span></span>
+                </div>
+                <div>
+                    <span class="text-xs text-indigo-300 block">
+                        <span class="lang-en">Direct Flight Duration</span>
+                        <span class="lang-ja">直行便の所要時間</span>
+                    </span>
+                    <span class="text-2xl font-bold text-white">~9h 00m</span>
+                </div>
+                <div>
+                    <span class="text-xs text-indigo-300 block">
+                        <span class="lang-en">Passenger Group</span>
+                        <span class="lang-ja">対象グループ</span>
+                    </span>
+                    <span class="text-2xl font-bold text-white">
+                        <span class="lang-en">4 Students</span>
+                        <span class="lang-ja">学生 4名</span>
+                    </span>
+                </div>
+                <div>
+                    <span class="text-xs text-indigo-300 block">
+                        <span class="lang-en">Travel Window</span>
+                        <span class="lang-ja">旅行期間</span>
+                    </span>
+                    <span class="text-sm sm:text-base font-bold text-white block mt-1">
+                        Aug 17 – 27, 2026
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Group Calculator Section -->
+        <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+            <div class="border-b border-slate-100 pb-5 mb-6">
+                <h2 class="text-2xl font-bold text-slate-900 flex items-center gap-2">
+                    <span class="p-1.5 bg-emerald-100 text-emerald-800 rounded-lg">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                    </span>
+                    <span class="lang-en">Interactive Budget Calculator (4 Passengers)</span>
+                    <span class="lang-ja">4人分の総費用シミュレーター</span>
+                </h2>
+                <p class="text-sm text-slate-500 mt-1">
+                    <span class="lang-en">Tweak luggage options and choose your flight to see the actual cost comparison for the entire group.</span>
+                    <span class="lang-ja">受託手荷物や食事のオプションを変更して、グループ全員の実質総額をリアルタイムでシミュレーションできます。</span>
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Controls Column -->
+                <div class="lg:col-span-7 space-y-6">
+                    <!-- Step 1: Select Airline Option -->
+                    <div>
+                        <label class="block text-sm font-bold text-slate-700 mb-2">
+                            <span class="lang-en">1. Choose Base Flight Plan</span>
+                            <span class="lang-ja">1. ベースのフライトを選択</span>
+                        </label>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="flightSelectorContainer">
+                            <!-- Jetstar option -->
+                            <div onclick="selectCalcOption('jetstar')" id="calc-opt-jetstar" class="cursor-pointer border-2 border-indigo-600 bg-indigo-50/40 p-4 rounded-xl transition-all hover:bg-slate-50 relative">
+                                <span class="absolute top-2 right-2 bg-indigo-600 text-white text-[10px] uppercase tracking-wider font-extrabold px-2 py-0.5 rounded-full">
+                                    <span class="lang-en">Cheapest</span>
+                                    <span class="lang-ja">最安</span>
+                                </span>
+                                <div class="font-bold text-slate-950">Jetstar Airways</div>
+                                <div class="text-xs text-slate-500"><span class="lang-en">Direct (LCC Base)</span><span class="lang-ja">直行便 (LCCベース)</span></div>
+                                <div class="mt-2 text-lg font-extrabold text-indigo-700">¥98,000 <span class="text-xs text-slate-500 font-normal">/ pp</span></div>
+                            </div>
+                            <!-- Qantas option -->
+                            <div onclick="selectCalcOption('qantas')" id="calc-opt-qantas" class="cursor-pointer border border-slate-200 p-4 rounded-xl transition-all hover:bg-slate-50">
+                                <div class="font-bold text-slate-950">Qantas Airways</div>
+                                <div class="text-xs text-slate-500"><span class="lang-en">Direct (Full Service)</span><span class="lang-ja">直行便 (フルサービス)</span></div>
+                                <div class="mt-2 text-lg font-extrabold text-slate-900">¥132,000 <span class="text-xs text-slate-500 font-normal">/ pp</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Baggage Settings -->
+                    <div class="border-t border-slate-100 pt-6">
+                        <div class="flex items-center justify-between mb-2">
+                            <label class="block text-sm font-bold text-slate-700">
+                                <span class="lang-en">2. Baggage Selection</span>
+                                <span class="lang-ja">2. 受託手荷物の設定</span>
+                            </label>
+                            <span class="text-xs font-semibold px-2 py-1 bg-amber-100 text-amber-800 rounded-md" id="baggageTipLabel">
+                                <span class="lang-en">💡 Pro-Tip Selected: Sharing baggage!</span>
+                                <span class="lang-ja">💡 プロの裏技：荷物をシェア！</span>
+                            </span>
+                        </div>
+                        
+                        <!-- Baggage Selection Mode Buttons -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <button id="baggage-none" onclick="setBaggageMode('none')" class="py-2.5 px-4 rounded-xl border border-slate-200 text-sm font-semibold hover:bg-slate-50 transition-all text-slate-700 bg-white">
+                                <span class="lang-en">7kg Carry-on Only (¥0)</span>
+                                <span class="lang-ja">機内持ち込み7kgのみ (¥0)</span>
+                            </button>
+                            <button id="baggage-shared" onclick="setBaggageMode('shared')" class="py-2.5 px-4 rounded-xl border-2 border-indigo-600 bg-indigo-50/40 text-sm font-bold hover:bg-slate-50 transition-all text-indigo-950">
+                                <span class="lang-en">Shared Bag (2 x 20kg)</span>
+                                <span class="lang-ja">荷物シェア (20kg×2個)</span>
+                            </button>
+                            <button id="baggage-all" onclick="setBaggageMode('all')" class="py-2.5 px-4 rounded-xl border border-slate-200 text-sm font-semibold hover:bg-slate-50 transition-all text-slate-700 bg-white">
+                                <span class="lang-en">Everyone Gets 20kg</span>
+                                <span class="lang-ja">全員が20kg預ける</span>
+                            </button>
+                        </div>
+                        <p class="text-xs text-slate-400 mt-2" id="baggageHelpText">
+                            <span class="lang-en">*Qantas already includes 30kg baggage per person for free! We set this to ¥0 if Qantas is selected.</span>
+                            <span class="lang-ja">*カンタス航空は受託手荷物(30kg)が無料で含まれています。カンタス選択時は0円になります。</span>
+                        </p>
+                    </div>
+
+                    <!-- Step 3: Add-on Meal Toggles -->
+                    <div class="border-t border-slate-100 pt-6">
+                        <label class="block text-sm font-bold text-slate-700 mb-2">
+                            <span class="lang-en">3. In-flight Food & Drinks</span>
+                            <span class="lang-ja">3. 機内食・お食事の設定</span>
+                        </label>
+                        <div class="flex items-center gap-4">
+                            <label class="relative inline-flex items-center cursor-pointer select-none">
+                                <input type="checkbox" id="mealsCheckbox" class="sr-only peer" onchange="calculateGrandTotal()">
+                                <div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-indigo-600"></div>
+                                <span class="ml-3 text-sm font-medium text-slate-700">
+                                    <span class="lang-en">Include Meals for Jetstar flights (+¥4,500 round-trip / person)</span>
+                                    <span class="lang-ja">ジェットスターで機内食を追加する (+往復¥4,500 / 1人あたり)</span>
+                                </span>
+                            </label>
+                        </div>
+                        <p class="text-xs text-slate-400 mt-2" id="mealsHelpText">
+                            <span class="lang-en">*Qantas includes premium full-course hot meals and beverages for free.</span>
+                            <span class="lang-ja">*カンタス航空はフルサービスの機内食とドリンクが無料で含まれています。</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Price Panel Column -->
+                <div class="lg:col-span-5 bg-slate-900 text-white rounded-2xl p-6 flex flex-col justify-between shadow-lg">
+                    <div>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-indigo-400 block mb-1">
+                            <span class="lang-en">Estimated Total Cost for 4 Students</span>
+                            <span class="lang-ja">学生4名の見積もり総額</span>
+                        </span>
+                        
+                        <div class="text-4xl sm:text-5xl font-black text-white tracking-tight mt-1" id="grandTotalDisplay">
+                            ¥392,000
+                        </div>
+                        
+                        <div class="text-sm text-slate-400 mt-2">
+                            <span class="lang-en">Per student: </span><span class="lang-ja">1人あたり: </span>
+                            <span class="font-bold text-white text-base" id="perPersonDisplay">¥98,000</span>
+                        </div>
+
+                        <!-- Cost Breakdown Table -->
+                        <div class="mt-6 pt-6 border-t border-slate-800 space-y-2.5 text-xs text-slate-300">
+                            <div class="flex justify-between">
+                                <span class="lang-en">Base Flights (4 pax)</span>
+                                <span class="lang-ja">基本航空券（4名分）</span>
+                                <span class="font-medium text-white" id="breakdownBase">¥392,000</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="lang-en">Add-on Luggage</span>
+                                <span class="lang-ja">追加受託手荷物</span>
+                                <span class="font-medium text-emerald-400" id="breakdownBaggage">¥10,000</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="lang-en">Add-on Meals</span>
+                                <span class="lang-ja">機内食オプション</span>
+                                <span class="font-medium text-indigo-400" id="breakdownMeals">¥0</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Call To Action & Carrier Link -->
+                    <div class="mt-8 pt-6 border-t border-slate-800">
+                        <a href="https://www.jetstar.com" target="_blank" id="bookingButton" class="w-full inline-flex items-center justify-center bg-indigo-600 hover:bg-indigo-500 text-white font-extrabold py-3.5 px-4 rounded-xl transition-all shadow-md group">
+                            <span class="lang-en">Go to Official Jetstar Site</span>
+                            <span class="lang-ja">ジェットスター公式サイトへ</span>
+                            <!-- External Link icon -->
+                            <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                        <span class="block text-center text-[10px] text-slate-500 mt-2">
+                            <span class="lang-en">*Always book directly with the airline to secure the best student-friendly flexible policies.</span>
+                            <span class="lang-ja">*急な変更に備え、航空券は必ず公式サイトから直接購入されることをお勧めします。</span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- All Flight Options Cards Grid -->
+        <section class="space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <h2 class="text-2xl font-black text-slate-900 tracking-tight">
+                        <span class="lang-en">Recommended Flight Routes</span>
+                        <span class="lang-ja">おすすめフライトルート一覧</span>
+                    </h2>
+                    <p class="text-sm text-slate-500">
+                        <span class="lang-en">Compare routes, timing schedules, and specific airline parameters below.</span>
+                        <span class="lang-ja">各航空会社の運行スケジュール、詳細な特徴、メリットをご確認いただけます。</span>
+                    </p>
+                </div>
+
+                <!-- Filters for flight types -->
+                <div class="flex items-center gap-2 bg-slate-200/60 p-1.5 rounded-xl border border-slate-200">
+                    <button onclick="filterFlights('all')" id="filter-all" class="px-3 py-1.5 text-xs font-bold rounded-lg transition-all bg-white text-slate-900 shadow-sm">
+                        <span class="lang-en">All Flights</span>
+                        <span class="lang-ja">すべて</span>
+                    </button>
+                    <button onclick="filterFlights('direct')" id="filter-direct" class="px-3 py-1.5 text-xs font-bold rounded-lg transition-all text-slate-600 hover:text-slate-900">
+                        <span class="lang-en">Direct (Fastest)</span>
+                        <span class="lang-ja">直行便（最速）</span>
+                    </button>
+                    <button onclick="filterFlights('stopover')" id="filter-stopover" class="px-3 py-1.5 text-xs font-bold rounded-lg transition-all text-slate-600 hover:text-slate-900">
+                        <span class="lang-en">1-Stop (Flexible)</span>
+                        <span class="lang-ja">1回乗継（選択肢多）</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="flightCardsGrid">
+                
+                <!-- Card 1: Jetstar -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between" data-type="direct">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center space-x-2.5">
+                                <div class="w-10 h-10 bg-orange-100 rounded-lg flex items-center justify-center font-bold text-orange-600">JQ</div>
+                                <div>
+                                    <h3 class="font-bold text-slate-950 text-base leading-tight">Jetstar Airways</h3>
+                                    <span class="text-xs text-slate-500 uppercase font-bold tracking-wider">
+                                        <span class="lang-en">Direct • Low Cost</span>
+                                        <span class="lang-ja">直行便 • 格安LCC</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <span class="text-sm font-black text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">
+                                ¥88k - ¥108k
+                            </span>
+                        </div>
+
+                        <!-- Schedule details -->
+                        <div class="space-y-3.5 border-t border-slate-100 pt-4 text-xs">
+                            <div>
+                                <span class="text-slate-400 font-semibold block uppercase tracking-wider mb-1">
+                                    <span class="lang-en">Outbound (Aug 17, 2026)</span>
+                                    <span class="lang-ja">往路（2026年8月17日）</span>
+                                </span>
+                                <div class="flex justify-between items-center bg-slate-50 p-2.5 rounded-lg border border-slate-100">
+                                    <div>
+                                        <span class="font-extrabold text-slate-800">20:50</span> <span class="text-slate-400">NRT</span>
+                                    </div>
+                                    <div class="text-slate-400">➔ (8h 55m) ➔</div>
+                                    <div>
+                                        <span class="font-extrabold text-slate-800">06:45<sup class="text-[9px] text-indigo-500 font-bold">+1</sup></span> <span class="text-slate-400">BNE</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <span class="text-slate-400 font-semibold block uppercase tracking-wider mb-1">
+                                    <span class="lang-en">Inbound (Aug 27, 2026)</span>
+                                    <span class="lang-ja">復路（2026年8月27日）</span>
+                                </span>
+                                <div class="flex justify-between items-center bg-slate-50 p-2.5 rounded-lg border border-slate-100">
+                                    <div>
+                                        <span class="font-extrabold text-slate-800">09:30</span> <span class="text-slate-400">BNE</span>
+                                    </div>
+                                    <div class="text-slate-400">➔ (9h 10m) ➔</div>
+                                    <div>
+                                        <span class="font-extrabold text-slate-800">17:40</span> <span class="text-slate-400">NRT</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Features list -->
+                        <ul class="mt-4 space-y-1 text-xs text-slate-500 pl-1">
+                            <li class="flex items-center gap-1.5">
+                                <span class="text-orange-500 font-bold">✔</span>
+                                <span class="lang-en">Dreamliner B787-8 (Great air pressure/comfort)</span>
+                                <span class="lang-ja">ボーイング787-8型機（静かで気圧が安定）</span>
+                            </li>
+                            <li class="flex items-center gap-1.5">
+                                <span class="text-red-500 font-bold">✘</span>
+                                <span class="lang-en">Meals, pillows, entertainment are paid add-ons</span>
+                                <span class="lang-ja">食事・枕・エンタメは別途有料</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-50 p-4 border-t border-slate-200/60">
+                        <a href="https://www.jetstar.com" target="_blank" class="w-full inline-flex items-center justify-center bg-white hover:bg-slate-100 text-slate-800 font-bold py-2 px-4 rounded-xl text-xs border border-slate-200 shadow-sm transition-all">
+                            <span class="lang-en">Book Directly on Jetstar.com</span>
+                            <span class="lang-ja">ジェットスター公式サイトへ</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Qantas -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between" data-type="direct">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center space-x-2.5">
+                                <div class="w-10 h-10 bg-red-100 rounded-lg flex items-center justify-center font-bold text-red-600">QF</div>
+                                <div>
+                                    <h3 class="font-bold text-slate-950 text-base leading-tight">Qantas Airways</h3>
+                                    <span class="text-xs text-slate-500 uppercase font-bold tracking-wider">
+                                        <span class="lang-en">Direct • Full Service</span>
+                                        <span class="lang-ja">直行便 • フルサービスキャリア</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <span class="text-sm font-black text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">
+                                ¥120k - ¥145k
+                            </span>
+                        </div>
+
+                        <!-- Schedule details -->
+                        <div class="space-y-3.5 border-t border-slate-100 pt-4 text-xs">
+                            <div>
+                                <span class="text-slate-400 font-semibold block uppercase tracking-wider mb-1">
+                                    <span class="lang-en">Outbound (Aug 17, 2026)</span>
+                                    <span class="lang-ja">往路（2026年8月17日）</span>
+                                </span>
+                                <div class="flex justify-between items-center bg-slate-50 p-2.5 rounded-lg border border-slate-100">
+                                    <div>
+                                        <span class="font-extrabold text-slate-800">21:45</span> <span class="text-slate-400">NRT</span>
+                                    </div>
+                                    <div class="text-slate-400">➔ (9h 00m) ➔</div>
+                                    <div>
+                                        <span class="font-extrabold text-slate-800">07:45<sup class="text-[9px] text-indigo-500 font-bold">+1</sup></span> <span class="text-slate-400">BNE</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <span class="text-slate-400 font-semibold block uppercase tracking-wider mb-1">
+                                    <span class="lang-en">Inbound (Aug 27, 2026)</span>
+                                    <span class="lang-ja">復路（2026年8月27日）</span>
+                                </span>
+                                <div class="flex justify-between items-center bg-slate-50 p-2.5 rounded-lg border border-slate-100">
+                                    <div>
+                                        <span class="font-extrabold text-slate-800">09:20</span> <span class="text-slate-400">BNE</span>
+                                    </div>
+                                    <div class="text-slate-400">➔ (9h 10m) ➔</div>
+                                    <div>
+                                        <span class="font-extrabold text-slate-800">17:30</span> <span class="text-slate-400">NRT</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Features list -->
+                        <ul class="mt-4 space-y-1 text-xs text-slate-500 pl-1">
+                            <li class="flex items-center gap-1.5">
+                                <span class="text-emerald-500 font-bold">✔</span>
+                                <span class="lang-en">Includes 30kg checked baggage per person</span>
+                                <span class="lang-ja">30kg分の預け荷物が無料（1名あたり）</span>
+                            </li>
+                            <li class="flex items-center gap-1.5">
+                                <span class="text-emerald-500 font-bold">✔</span>
+                                <span class="lang-en">Free hot meals, beverages & premium seat entertainment</span>
+                                <span class="lang-ja">機内食・ドリンク・シートモニター映画すべて無料</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-50 p-4 border-t border-slate-200/60">
+                        <a href="https://www.qantas.com" target="_blank" class="w-full inline-flex items-center justify-center bg-white hover:bg-slate-100 text-slate-800 font-bold py-2 px-4 rounded-xl text-xs border border-slate-200 shadow-sm transition-all">
+                            <span class="lang-en">Book Directly on Qantas.com</span>
+                            <span class="lang-ja">カンタス航空公式サイトへ</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Fiji Airways -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between" data-type="stopover">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center space-x-2.5">
+                                <div class="w-10 h-10 bg-teal-100 rounded-lg flex items-center justify-center font-bold text-teal-600">FJ</div>
+                                <div>
+                                    <h3 class="font-bold text-slate-950 text-base leading-tight">Fiji Airways</h3>
+                                    <span class="text-xs text-slate-500 uppercase font-bold tracking-wider">
+                                        <span class="lang-en">1-Stop (via Nadi) • Exotic Option</span>
+                                        <span class="lang-ja">1回乗継（ナンディ経由）• 快適な別案</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <span class="text-sm font-black text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">
+                                ¥115k - ¥130k
+                            </span>
+                        </div>
+
+                        <!-- Schedule details -->
+                        <div class="space-y-3.5 border-t border-slate-100 pt-4 text-xs">
+                            <div>
+                                <span class="text-slate-400 font-semibold block uppercase tracking-wider mb-1">
+                                    <span class="lang-en">Outbound Routing</span>
+                                    <span class="lang-ja">往路スケジュール</span>
+                                </span>
+                                <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-100">
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-extrabold text-slate-800">TYO ➔ NAN ➔ BNE</span>
+                                    </div>
+                                    <p class="text-[10px] text-slate-400 mt-1">
+                                        <span class="lang-en">Layover in Nadi (NAN) - Great South Pacific vibe</span>
+                                        <span class="lang-ja">ナンディ（フィジー）経由 - リゾート感あふれる空間</span>
+                                    </p>
+                                </div>
+                            </div>
+                            <div>
+                                <span class="text-slate-400 font-semibold block uppercase tracking-wider mb-1">
+                                    <span class="lang-en">Inbound Routing</span>
+                                    <span class="lang-ja">復路スケジュール</span>
+                                </span>
+                                <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-100">
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-extrabold text-slate-800">BNE ➔ NAN ➔ TYO</span>
+                                    </div>
+                                    <p class="text-[10px] text-slate-400 mt-1">
+                                        <span class="lang-en">Excellent backup option if Jetstar sells out.</span>
+                                        <span class="lang-ja">ジェットスター完売時の優秀な第二候補です。</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Features list -->
+                        <ul class="mt-4 space-y-1 text-xs text-slate-500 pl-1">
+                            <li class="flex items-center gap-1.5">
+                                <span class="text-emerald-500 font-bold">✔</span>
+                                <span class="lang-en">Full service (food, luggage included)</span>
+                                <span class="lang-ja">フルサービス（機内食・受託手荷物込み）</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-50 p-4 border-t border-slate-200/60">
+                        <a href="https://www.fijiairways.com" target="_blank" class="w-full inline-flex items-center justify-center bg-white hover:bg-slate-100 text-slate-800 font-bold py-2 px-4 rounded-xl text-xs border border-slate-200 shadow-sm transition-all">
+                            <span class="lang-en">Book on FijiAirways.com</span>
+                            <span class="lang-ja">フィジーエアウェイズ公式サイトへ</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 4: VietJet Air -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between" data-type="stopover">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center space-x-2.5">
+                                <div class="w-10 h-10 bg-rose-100 rounded-lg flex items-center justify-center font-bold text-rose-600">VJ</div>
+                                <div>
+                                    <h3 class="font-bold text-slate-950 text-base leading-tight">VietJet Air</h3>
+                                    <span class="text-xs text-slate-500 uppercase font-bold tracking-wider">
+                                        <span class="lang-en">1-Stop (via HCMC) • Ultra LCC</span>
+                                        <span class="lang-ja">1回乗継（ホーチミン経由）• 格安LCC</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <span class="text-sm font-black text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">
+                                ¥120k - ¥147k
+                            </span>
+                        </div>
+
+                        <!-- Schedule details -->
+                        <div class="space-y-3.5 border-t border-slate-100 pt-4 text-xs">
+                            <div>
+                                <span class="text-slate-400 font-semibold block uppercase tracking-wider mb-1">
+                                    <span class="lang-en">Flight Routing Details</span>
+                                    <span class="lang-ja">運行ルートの特徴</span>
+                                </span>
+                                <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-100">
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-extrabold text-slate-800">TYO ➔ SGN ➔ BNE</span>
+                                    </div>
+                                    <p class="text-[10px] text-slate-400 mt-1">
+                                        <span class="lang-en">Layovers at Tan Son Nhat (SGN) can be very long.</span>
+                                        <span class="lang-ja">ホーチミンでの乗継時間が非常に長くなる場合があります。</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Features list -->
+                        <ul class="mt-4 space-y-1 text-xs text-slate-500 pl-1">
+                            <li class="flex items-center gap-1.5">
+                                <span class="text-amber-500 font-bold">⚠</span>
+                                <span class="lang-en">LCC Rules Apply: pay extra for everything.</span>
+                                <span class="lang-ja">LCC規約適用: すべての追加要素が有料。</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-50 p-4 border-t border-slate-200/60">
+                        <a href="https://www.vietjetair.com" target="_blank" class="w-full inline-flex items-center justify-center bg-white hover:bg-slate-100 text-slate-800 font-bold py-2 px-4 rounded-xl text-xs border border-slate-200 shadow-sm transition-all">
+                            <span class="lang-en">Book on VietJetAir.com</span>
+                            <span class="lang-ja">ベトジェット公式サイトへ</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 5: Cathay Pacific -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between" data-type="stopover">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center space-x-2.5">
+                                <div class="w-10 h-10 bg-emerald-100 rounded-lg flex items-center justify-center font-bold text-emerald-800">CX</div>
+                                <div>
+                                    <h3 class="font-bold text-slate-950 text-base leading-tight">Cathay Pacific</h3>
+                                    <span class="text-xs text-slate-500 uppercase font-bold tracking-wider">
+                                        <span class="lang-en">1-Stop (via HKG) • Premium Service</span>
+                                        <span class="lang-ja">1回乗継（香港経由）• プレミアムキャリア</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <span class="text-sm font-black text-slate-600 bg-slate-100 px-3 py-1 rounded-full">
+                                <span class="lang-en">Overnight</span><span class="lang-ja">機内泊便</span>
+                            </span>
+                        </div>
+
+                        <!-- Schedule details -->
+                        <div class="space-y-3.5 border-t border-slate-100 pt-4 text-xs">
+                            <div>
+                                <span class="text-slate-400 font-semibold block uppercase tracking-wider mb-1">
+                                    <span class="lang-en">Overnight Flight (Aug 26 Late)</span>
+                                    <span class="lang-ja">帰路・深夜発（8月26日深夜）</span>
+                                </span>
+                                <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-100">
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-extrabold text-slate-800">BNE 23:45 ➔ HKG ➔ NRT 16:30 <span class="text-[9px] text-indigo-500 font-bold">(Aug 27)</span></span>
+                                    </div>
+                                    <p class="text-[10px] text-slate-400 mt-1">
+                                        <span class="lang-en">Allows students to maximize their final full day in Brisbane.</span>
+                                        <span class="lang-ja">最終日もブリスベンを終日満喫してから深夜に帰国可能。</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Features list -->
+                        <ul class="mt-4 space-y-1 text-xs text-slate-500 pl-1">
+                            <li class="flex items-center gap-1.5">
+                                <span class="text-emerald-500 font-bold">✔</span>
+                                <span class="lang-en">Top tier customer comfort & baggage allowance</span>
+                                <span class="lang-ja">世界トップレベルの快適性と手荷物許容量</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-50 p-4 border-t border-slate-200/60">
+                        <a href="https://www.cathaypacific.com" target="_blank" class="w-full inline-flex items-center justify-center bg-white hover:bg-slate-100 text-slate-800 font-bold py-2 px-4 rounded-xl text-xs border border-slate-200 shadow-sm transition-all">
+                            <span class="lang-en">Book on CathayPacific.com</span>
+                            <span class="lang-ja">キャセイパシフィック公式サイトへ</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 6: Singapore Airlines -->
+                <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between" data-type="stopover">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center space-x-2.5">
+                                <div class="w-10 h-10 bg-amber-100 rounded-lg flex items-center justify-center font-bold text-amber-800">SQ</div>
+                                <div>
+                                    <h3 class="font-bold text-slate-950 text-base leading-tight">Singapore Airlines</h3>
+                                    <span class="text-xs text-slate-500 uppercase font-bold tracking-wider">
+                                        <span class="lang-en">1-Stop (via SIN) • Luxury Comfort</span>
+                                        <span class="lang-ja">1回乗継（シンガポール経由）• 最高品質</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <span class="text-sm font-black text-slate-600 bg-slate-100 px-3 py-1 rounded-full">
+                                <span class="lang-en">Overnight</span><span class="lang-ja">機内泊便</span>
+                            </span>
+                        </div>
+
+                        <!-- Schedule details -->
+                        <div class="space-y-3.5 border-t border-slate-100 pt-4 text-xs">
+                            <div>
+                                <span class="text-slate-400 font-semibold block uppercase tracking-wider mb-1">
+                                    <span class="lang-en">Overnight Flight (Aug 26 Late)</span>
+                                    <span class="lang-ja">帰路・深夜発（8月26日深夜）</span>
+                                </span>
+                                <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-100">
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-extrabold text-slate-800">BNE 23:40 ➔ SIN ➔ NRT <span class="text-[9px] text-indigo-500 font-bold">(Aug 27)</span></span>
+                                    </div>
+                                    <p class="text-[10px] text-slate-400 mt-1">
+                                        <span class="lang-en">Layover at Singapore Changi - the world's best airport.</span>
+                                        <span class="lang-ja">シンガポール・チャンギ空港（世界最高の空港）経由。</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Features list -->
+                        <ul class="mt-4 space-y-1 text-xs text-slate-500 pl-1">
+                            <li class="flex items-center gap-1.5">
+                                <span class="text-emerald-500 font-bold">✔</span>
+                                <span class="lang-en">Award winning meal service & student deals often available</span>
+                                <span class="lang-ja">数々の賞を受賞した機内食。学割プランもある場合あり。</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-slate-50 p-4 border-t border-slate-200/60">
+                        <a href="https://www.singaporeair.com" target="_blank" class="w-full inline-flex items-center justify-center bg-white hover:bg-slate-100 text-slate-800 font-bold py-2 px-4 rounded-xl text-xs border border-slate-200 shadow-sm transition-all">
+                            <span class="lang-en">Book on SingaporeAir.com</span>
+                            <span class="lang-ja">シンガポール航空公式サイトへ</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Pro-Tips / Student Strategy Guide Accordion -->
+        <section class="bg-indigo-50/50 rounded-3xl p-6 sm:p-8 border border-indigo-100">
+            <h2 class="text-2xl font-bold text-indigo-950 flex items-center gap-2 mb-6">
+                <span class="p-1.5 bg-indigo-100 text-indigo-800 rounded-lg">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                </span>
+                <span class="lang-en">Pro-Tips for Budget-Conscious Students</span>
+                <span class="lang-ja">予算重視の学生向けプロの旅行テクニック</span>
+            </h2>
+
+            <div class="space-y-4">
+                
+                <!-- Tip 1 -->
+                <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-sm">
+                    <button onclick="toggleAccordion(1)" class="w-full text-left p-5 flex justify-between items-center hover:bg-slate-50 transition-all">
+                        <span class="font-extrabold text-slate-900 text-base flex items-center gap-2">
+                            <span class="text-indigo-600">01</span>
+                            <span class="lang-en">The "Baggage Sharing" Strategy (Highly Recommended)</span>
+                            <span class="lang-ja">「手荷物シェア」の極意（イチオシ）</span>
+                        </span>
+                        <span class="text-slate-400" id="acc-icon-1">▼</span>
+                    </button>
+                    <div id="acc-content-1" class="px-5 pb-5 text-sm text-slate-600 border-t border-slate-100 pt-4 hidden">
+                        <p class="leading-relaxed">
+                            <span class="lang-en">Instead of buying expensive "plus bundles" that add 20kg to every single passenger's ticket on Jetstar, buy standard <b>Starter Light</b> tickets for everyone. Then, add only one or two 20kg–30kg checked bags to one student's booking. Distribute heavy goods among the shared baggage! This saves over <b>¥20,000 ($130 USD)</b> in baggage fees for the group.</span>
+                            <span class="lang-ja">ジェットスター等のLCCを予約する際、全員の航空券に「プラスパッケージ」で受託手荷物を付けると非常に高額になります。裏技として、全員が<b>手荷物なしの基本プラン</b>で予約し、<b>代表者1名の予約にだけ往復20kg〜30kgの受託手荷物を1〜2個追加</b>して全員でシェアしましょう。これだけでグループ全体で<b>20,000円以上</b>浮かせることができます。</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tip 2 -->
+                <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-sm">
+                    <button onclick="toggleAccordion(2)" class="w-full text-left p-5 flex justify-between items-center hover:bg-slate-50 transition-all">
+                        <span class="font-extrabold text-slate-900 text-base flex items-center gap-2">
+                            <span class="text-indigo-600">02</span>
+                            <span class="lang-en">Bring Your Own Snacks & Empty Reusable Bottles</span>
+                            <span class="lang-ja">機内用のスナックとお水は持ち込むべし</span>
+                        </span>
+                        <span class="text-slate-400" id="acc-icon-2">▼</span>
+                    </button>
+                    <div id="acc-content-2" class="px-5 pb-5 text-sm text-slate-600 border-t border-slate-100 pt-4 hidden">
+                        <p class="leading-relaxed">
+                            <span class="lang-en">Jetstar charges high prices on-board for water, coffee, and meals. Have the students bring their own snack items and clean, empty reusable water bottles through security, then fill them up at the free terminal water dispensers before boarding.</span>
+                            <span class="lang-ja">ジェットスター機内での食べ物や飲み物の販売価格は高めに設定されています。セキュリティ通過後に自動販売機でお茶を買うか、空のマイボトルを持参して制限エリア内の給水機で飲料水を汲んでから搭乗することをおすすめします。</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tip 3 -->
+                <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-sm">
+                    <button onclick="toggleAccordion(3)" class="w-full text-left p-5 flex justify-between items-center hover:bg-slate-50 transition-all">
+                        <span class="font-extrabold text-slate-900 text-base flex items-center gap-2">
+                            <span class="text-indigo-600">03</span>
+                            <span class="lang-en">Optimized Transit: Narita & Brisbane Airport Transfers</span>
+                            <span class="lang-ja">空港アクセス費用も賢く抑える</span>
+                        </span>
+                        <span class="text-slate-400" id="acc-icon-3">▼</span>
+                    </button>
+                    <div id="acc-content-3" class="px-5 pb-5 text-sm text-slate-600 border-t border-slate-100 pt-4 hidden">
+                        <p class="leading-relaxed">
+                            <span class="lang-en"><b>At Narita (NRT):</b> Jetstar departs from Terminal 3. The cheapest route is via the TYO-NRT airport bus (approx. ¥1,300) or Keisei Main Line trains. <br><br><b>At Brisbane (BNE):</b> Taking a taxi or Uber split 4 ways (approx. $50–$60 AUD total) is often <b>cheaper</b> than buying four individual Airtrain tickets ($21.90 AUD per student).</span>
+                            <span class="lang-ja"><b>成田空港（NRT）:</b> ジェットスターは第3ターミナルから出発します。アクセスには最安の成田シャトルバス（約1,300円）か、京成本線の利用が格安です。<br><br><b>ブリスベン空港（BNE）:</b> 空港から市内へのアクセスは、学生4人ならAirtrainチケットを4枚買う（1人21.90豪ドル＝計約88豪ドル）よりも、<b>Uberやタクシーを割り勘する（合計約50〜60豪ドル）方が安くて快適</b>です。</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tip 4 -->
+                <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-sm">
+                    <button onclick="toggleAccordion(4)" class="w-full text-left p-5 flex justify-between items-center hover:bg-slate-50 transition-all">
+                        <span class="font-extrabold text-slate-900 text-base flex items-center gap-2">
+                            <span class="text-indigo-600">04</span>
+                            <span class="lang-en">Look out for Student & Youth Discounts</span>
+                            <span class="lang-ja">学割専用プラットフォームの活用</span>
+                        </span>
+                        <span class="text-slate-400" id="acc-icon-4">▼</span>
+                    </button>
+                    <div id="acc-content-4" class="px-5 pb-5 text-sm text-slate-600 border-t border-slate-100 pt-4 hidden">
+                        <p class="leading-relaxed">
+                            <span class="lang-en">For full service airlines like Qantas, Singapore Airlines, and Cathay Pacific, check specialized student travel aggregators like <i>StudentUniverse</i> or <i>STA Travel</i>. They sometimes feature direct flight savings or flexible booking terms specifically for active university/high school students.</span>
+                            <span class="lang-ja">カンタス、シンガポール航空、キャセイパシフィックなどのレガシーキャリアを利用する際は、<i>StudentUniverse</i> などの学生専用予約サイトを確認すると、限定割や手荷物無料アップグレードなどの特典が適用できる場合があります。</span>
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 mt-20 border-t border-slate-800 text-center text-xs">
+        <div class="max-w-7xl mx-auto px-4 space-y-3">
+            <p>
+                <span class="lang-en">© 2026 Student Travel Hub Tokyo ➔ Brisbane. Rates represent live averages for August 2026 flights.</span>
+                <span class="lang-ja">© 2026 学生旅行ハブ 東京 ➔ ブリスベン. 価格データは2026年8月搭乗分の目安価格を表示しています。</span>
+            </p>
+            <p>
+                <span class="lang-en">Pricing subject to standard seat inventory dynamics. Baggage strategy estimates calculated for 4 passengers.</span>
+                <span class="lang-ja">航空料金は常に変動します。荷物シェア総額は4名同時手配時のシミュレーションです。</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Interactive Logic Block -->
+    <script>
+        // State variables
+        let selectedAirline = 'jetstar'; // 'jetstar' or 'qantas'
+        let baggageMode = 'shared'; // 'none', 'shared', 'all'
+        
+        // Flight parameters for calculations (pricing per person in YEN)
+        const PRICING = {
+            jetstar: {
+                base: 98000,
+                baggagePerUnit: 5000, // Cost for 1 checked bag round-trip
+                mealPerPerson: 4500,
+                link: 'https://www.jetstar.com'
+            },
+            qantas: {
+                base: 132000,
+                baggagePerUnit: 0, // Free baggage included!
+                mealPerPerson: 0, // Free food included!
+                link: 'https://www.qantas.com'
+            }
+        };
+
+        // Initialize view on load
+        window.onload = function() {
+            // Default load states
+            calculateGrandTotal();
+            // Automatically open the first accordion
+            toggleAccordion(1);
+        };
+
+        // Toggle Language (English <-> Japanese)
+        function toggleLanguage() {
+            const htmlElement = document.documentElement;
+            const currentLang = htmlElement.getAttribute('lang') || 'en';
+            const nextLang = (currentLang === 'en') ? 'ja' : 'en';
+            htmlElement.setAttribute('lang', nextLang);
+        }
+
+        // Manage calculations
+        function selectCalcOption(airline) {
+            selectedAirline = airline;
+            
+            // Toggle active classes on selectors
+            const jetstarBtn = document.getElementById('calc-opt-jetstar');
+            const qantasBtn = document.getElementById('calc-opt-qantas');
+            
+            if (airline === 'jetstar') {
+                jetstarBtn.className = "cursor-pointer border-2 border-indigo-600 bg-indigo-50/40 p-4 rounded-xl transition-all hover:bg-slate-50 relative";
+                qantasBtn.className = "cursor-pointer border border-slate-200 p-4 rounded-xl transition-all hover:bg-slate-50";
+                
+                // Show meal settings and enable inputs
+                document.getElementById('mealsCheckbox').disabled = false;
+                document.getElementById('mealsHelpText').classList.add('hidden');
+                document.getElementById('baggageTipLabel').classList.remove('hidden');
+                document.getElementById('baggageHelpText').classList.add('hidden');
+            } else {
+                qantasBtn.className = "cursor-pointer border-2 border-indigo-600 bg-indigo-50/40 p-4 rounded-xl transition-all hover:bg-slate-50 relative";
+                jetstarBtn.className = "cursor-pointer border border-slate-200 p-4 rounded-xl transition-all hover:bg-slate-50";
+                
+                // Disable meals inputs for Qantas as they are free
+                document.getElementById('mealsCheckbox').disabled = true;
+                document.getElementById('mealsCheckbox').checked = false;
+                document.getElementById('mealsHelpText').classList.remove('hidden');
+                document.getElementById('baggageTipLabel').classList.add('hidden');
+                document.getElementById('baggageHelpText').classList.remove('hidden');
+            }
+            
+            calculateGrandTotal();
+        }
+
+        function setBaggageMode(mode) {
+            baggageMode = mode;
+            
+            // Buttons list
+            const btnNone = document.getElementById('baggage-none');
+            const btnShared = document.getElementById('baggage-shared');
+            const btnAll = document.getElementById('baggage-all');
+            
+            // Reset styles
+            [btnNone, btnShared, btnAll].forEach(btn => {
+                btn.className = "py-2.5 px-4 rounded-xl border border-slate-200 text-sm font-semibold hover:bg-slate-50 transition-all text-slate-700 bg-white";
+            });
+            
+            // Set active class
+            const activeBtn = document.getElementById('baggage-' + mode);
+            activeBtn.className = "py-2.5 px-4 rounded-xl border-2 border-indigo-600 bg-indigo-50/40 text-sm font-bold hover:bg-slate-50 transition-all text-indigo-950";
+            
+            // Manage baggage tip helper indicator
+            const tipLabel = document.getElementById('baggageTipLabel');
+            if (mode === 'shared' && selectedAirline === 'jetstar') {
+                tipLabel.classList.remove('opacity-0');
+            } else {
+                tipLabel.classList.add('opacity-0');
+            }
+
+            calculateGrandTotal();
+        }
+
+        function calculateGrandTotal() {
+            const pricingModel = PRICING[selectedAirline];
+            
+            // 4 students base price
+            let baseTotal = pricingModel.base * 4;
+            
+            // Baggage logic
+            let baggageTotal = 0;
+            if (selectedAirline === 'jetstar') {
+                if (baggageMode === 'shared') {
+                    // Shared: 2 checked bags round-trip for the group
+                    baggageTotal = pricingModel.baggagePerUnit * 2;
+                } else if (baggageMode === 'all') {
+                    // Everyone gets a bag: 4 bags
+                    baggageTotal = pricingModel.baggagePerUnit * 4;
+                }
+            } // Qantas is ¥0
+            
+            // Meals logic
+            let mealsTotal = 0;
+            const mealsIncluded = document.getElementById('mealsCheckbox').checked;
+            if (selectedAirline === 'jetstar' && mealsIncluded) {
+                mealsTotal = pricingModel.mealPerPerson * 4;
+            } // Qantas is free
+            
+            // Calculate final totals
+            const grandTotal = baseTotal + baggageTotal + mealsTotal;
+            const perPerson = Math.round(grandTotal / 4);
+            
+            // Render outputs
+            document.getElementById('grandTotalDisplay').innerText = "¥" + grandTotal.toLocaleString();
+            document.getElementById('perPersonDisplay').innerText = "¥" + perPerson.toLocaleString();
+            
+            document.getElementById('breakdownBase').innerText = "¥" + baseTotal.toLocaleString();
+            document.getElementById('breakdownBaggage').innerText = "¥" + baggageTotal.toLocaleString();
+            document.getElementById('breakdownMeals').innerText = "¥" + mealsTotal.toLocaleString();
+            
+            // Adjust booking link
+            const bookingBtn = document.getElementById('bookingButton');
+            bookingBtn.href = pricingModel.link;
+            
+            const isJa = document.documentElement.getAttribute('lang') === 'ja';
+            if (selectedAirline === 'jetstar') {
+                bookingBtn.innerHTML = isJa ? `ジェットスター公式サイトへ` : `Go to Official Jetstar Site`;
+            } else {
+                bookingBtn.innerHTML = isJa ? `カンタス航空公式サイトへ` : `Go to Official Qantas Site`;
+            }
+        }
+
+        // Manage accordion toggling
+        function toggleAccordion(id) {
+            const content = document.getElementById('acc-content-' + id);
+            const icon = document.getElementById('acc-icon-' + id);
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.innerText = "▲";
+                icon.classList.add('text-indigo-600');
+            } else {
+                content.classList.add('hidden');
+                icon.innerText = "▼";
+                icon.classList.remove('text-indigo-600');
+            }
+        }
+
+        // Filter flights by direct vs stopover
+        function filterFlights(type) {
+            // Update active states on filter buttons
+            const btnAll = document.getElementById('filter-all');
+            const btnDirect = document.getElementById('filter-direct');
+            const btnStopover = document.getElementById('filter-stopover');
+            
+            [btnAll, btnDirect, btnStopover].forEach(btn => {
+                btn.className = "px-3 py-1.5 text-xs font-bold rounded-lg transition-all text-slate-600 hover:text-slate-900";
+            });
+            
+            const activeBtn = document.getElementById('filter-' + type);
+            activeBtn.className = "px-3 py-1.5 text-xs font-bold rounded-lg transition-all bg-white text-slate-900 shadow-sm";
+            
+            // Toggle visibility on cards
+            const cards = document.querySelectorAll('#flightCardsGrid > div');
+            cards.forEach(card => {
+                const cardType = card.getAttribute('data-type');
+                if (type === 'all' || cardType === type) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
